@@ -1,0 +1,528 @@
+{
+    "categories": [
+        {
+            "id": "cat_001",
+            "name": "Fine Wool",
+            "description": "Premium apparel wool known for its softness, fine diameter, and high value.",
+            "typical_regions": [
+                "Australia",
+                "New Zealand",
+                "South Africa",
+                "Argentina"
+            ],
+            "climate": "Moderate, Mediterranean",
+            "sources": [
+                {
+                    "source_name": "Sheep",
+                    "animal_scientific_name": "Ovis aries",
+                    "common_regions": [
+                        "Australia",
+                        "New Zealand",
+                        "Europe"
+                    ],
+                    "wool_types": [
+                        {
+                            "id": "wool_001",
+                            "name": "Merino Wool",
+                            "category": "Fine Wool",
+                            "source": "Sheep",
+                            "animal_breed": "Merino Sheep",
+                            "origin_country": "Australia",
+                            "origin_state_or_region": "New South Wales",
+                            "geographic_coordinates": "-31.8402, 145.6128",
+                            "climate_type": "Moderate",
+                            "fiber_diameter_microns": 18,
+                            "fiber_quality": "Fine",
+                            "staple_length_mm": 75,
+                            "natural_color": "White",
+                            "main_use": "Clothing",
+                            "sustainability_type": "Commercial"
+                        },
+                        {
+                            "id": "wool_002",
+                            "name": "Rambouillet Wool",
+                            "category": "Fine Wool",
+                            "source": "Sheep",
+                            "animal_breed": "Rambouillet",
+                            "origin_country": "France",
+                            "origin_state_or_region": "Île-de-France",
+                            "climate_type": "Temperate",
+                            "fiber_diameter_microns": 20,
+                            "fiber_quality": "Fine",
+                            "staple_length_mm": 65,
+                            "natural_color": "White",
+                            "main_use": "Clothing",
+                            "sustainability_type": "Heritage"
+                        },
+                        {
+                            "id": "wool_003",
+                            "name": "Lambswool",
+                            "category": "Fine Wool",
+                            "source": "Sheep",
+                            "animal_breed": "Various",
+                            "origin_country": "United Kingdom",
+                            "origin_state_or_region": "Scotland",
+                            "climate_type": "Temperate",
+                            "fiber_diameter_microns": 21,
+                            "fiber_quality": "Fine",
+                            "staple_length_mm": 50,
+                            "natural_color": "Various",
+                            "main_use": "Clothing",
+                            "sustainability_type": "Commercial"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "cat_002",
+            "name": "Medium Wool",
+            "description": "Versatile wool suitable for a variety of garments, blankets, and textiles.",
+            "typical_regions": [
+                "UK",
+                "India",
+                "USA",
+                "South America"
+            ],
+            "climate": "Temperate to Semi-Arid",
+            "sources": [
+                {
+                    "source_name": "Sheep",
+                    "animal_scientific_name": "Ovis aries",
+                    "common_regions": [
+                        "UK",
+                        "India"
+                    ],
+                    "wool_types": [
+                        {
+                            "id": "wool_004",
+                            "name": "Shetland Wool",
+                            "category": "Medium Wool",
+                            "source": "Sheep",
+                            "animal_breed": "Shetland Sheep",
+                            "origin_country": "United Kingdom",
+                            "origin_state_or_region": "Shetland Isles",
+                            "geographic_coordinates": "60.5000, -1.5000",
+                            "climate_type": "Marine",
+                            "fiber_diameter_microns": 23,
+                            "fiber_quality": "Medium",
+                            "staple_length_mm": 90,
+                            "natural_color": "Various",
+                            "main_use": "Clothing",
+                            "cultural_significance": "Traditional Fair Isle knitting",
+                            "sustainability_type": "Heritage"
+                        },
+                        {
+                            "id": "wool_005",
+                            "name": "Chokla Wool",
+                            "category": "Medium Wool",
+                            "source": "Sheep",
+                            "animal_breed": "Chokla Sheep",
+                            "origin_country": "India",
+                            "origin_state_or_region": "Rajasthan",
+                            "geographic_coordinates": "27.0238, 74.2179",
+                            "climate_type": "Arid",
+                            "fiber_diameter_microns": 28,
+                            "fiber_quality": "Medium",
+                            "staple_length_mm": 60,
+                            "natural_color": "White",
+                            "main_use": "Carpet",
+                            "sustainability_type": "Traditional"
+                        },
+                        {
+                            "id": "wool_006",
+                            "name": "Gaddi Wool",
+                            "category": "Medium Wool",
+                            "source": "Sheep",
+                            "animal_breed": "Gaddi Sheep",
+                            "origin_country": "India",
+                            "origin_state_or_region": "Himachal Pradesh",
+                            "geographic_coordinates": "31.1048, 77.1665",
+                            "climate_type": "Mountain",
+                            "fiber_diameter_microns": 25,
+                            "fiber_quality": "Medium",
+                            "staple_length_mm": 80,
+                            "natural_color": "White to Light Brown",
+                            "main_use": "Shawl",
+                            "cultural_significance": "Integral to Himalayan pastoral communities",
+                            "sustainability_type": "Traditional"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "cat_003",
+            "name": "Coarse Wool",
+            "description": "Strong, durable wool with high micron count, used for heavy outerwear and upholstery.",
+            "typical_regions": [
+                "UK",
+                "India",
+                "Middle East"
+            ],
+            "climate": "Various",
+            "sources": [
+                {
+                    "source_name": "Sheep",
+                    "animal_scientific_name": "Ovis aries",
+                    "common_regions": [
+                        "UK",
+                        "India"
+                    ],
+                    "wool_types": [
+                        {
+                            "id": "wool_007",
+                            "name": "Lincoln Wool",
+                            "category": "Coarse Wool",
+                            "source": "Sheep",
+                            "animal_breed": "Lincoln Longwool",
+                            "origin_country": "United Kingdom",
+                            "origin_state_or_region": "Lincolnshire",
+                            "climate_type": "Temperate",
+                            "fiber_diameter_microns": 40,
+                            "fiber_quality": "Coarse",
+                            "staple_length_mm": 200,
+                            "natural_color": "White",
+                            "main_use": "Upholstery",
+                            "sustainability_type": "Heritage"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "cat_004",
+            "name": "Carpet Wool",
+            "description": "Strong, resilient, and coarse wool specifically suited for carpets, rugs, and heavy blankets.",
+            "typical_regions": [
+                "India",
+                "Pakistan",
+                "Iran",
+                "Afghanistan"
+            ],
+            "climate": "Arid to Semi-Arid",
+            "sources": [
+                {
+                    "source_name": "Sheep",
+                    "animal_scientific_name": "Ovis aries",
+                    "common_regions": [
+                        "South Asia",
+                        "Middle East"
+                    ],
+                    "wool_types": [
+                        {
+                            "id": "wool_008",
+                            "name": "Dakhni Wool",
+                            "category": "Carpet Wool",
+                            "source": "Sheep",
+                            "animal_breed": "Deccani Sheep",
+                            "origin_country": "India",
+                            "origin_state_or_region": "Karnataka",
+                            "geographic_coordinates": "15.3173, 75.7139",
+                            "climate_type": "Semi-Arid",
+                            "fiber_diameter_microns": 45,
+                            "fiber_quality": "Coarse",
+                            "staple_length_mm": 70,
+                            "natural_color": "Black, Grey, White",
+                            "main_use": "Carpet",
+                            "cultural_significance": "Traditional Gongadi blankets of the Kuruba community",
+                            "sustainability_type": "Heritage"
+                        },
+                        {
+                            "id": "wool_009",
+                            "name": "Deccani Wool",
+                            "category": "Carpet Wool",
+                            "source": "Sheep",
+                            "animal_breed": "Deccani Sheep",
+                            "origin_country": "India",
+                            "origin_state_or_region": "Maharashtra",
+                            "geographic_coordinates": "19.7515, 75.7139",
+                            "climate_type": "Semi-Arid",
+                            "fiber_diameter_microns": 50,
+                            "fiber_quality": "Coarse",
+                            "staple_length_mm": 60,
+                            "natural_color": "Black, Brown",
+                            "main_use": "Blanket",
+                            "cultural_significance": "Used for local rough blankets protecting from weather",
+                            "sustainability_type": "Traditional"
+                        },
+                        {
+                            "id": "wool_010",
+                            "name": "Marwari Wool",
+                            "category": "Carpet Wool",
+                            "source": "Sheep",
+                            "animal_breed": "Marwari Sheep",
+                            "origin_country": "India",
+                            "origin_state_or_region": "Rajasthan",
+                            "geographic_coordinates": "26.2389, 73.0243",
+                            "climate_type": "Arid",
+                            "fiber_diameter_microns": 35,
+                            "fiber_quality": "Coarse",
+                            "staple_length_mm": 50,
+                            "natural_color": "White",
+                            "main_use": "Carpet",
+                            "sustainability_type": "Traditional"
+                        },
+                        {
+                            "id": "wool_011",
+                            "name": "Nali Wool",
+                            "category": "Carpet Wool",
+                            "source": "Sheep",
+                            "animal_breed": "Nali Sheep",
+                            "origin_country": "India",
+                            "origin_state_or_region": "Rajasthan",
+                            "climate_type": "Arid",
+                            "fiber_diameter_microns": 36,
+                            "fiber_quality": "Coarse",
+                            "staple_length_mm": 70,
+                            "natural_color": "White",
+                            "main_use": "Carpet",
+                            "sustainability_type": "Commercial"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "cat_005",
+            "name": "Luxury Wool",
+            "description": "Extremely soft, rare, and high-value fibers from specialized animals yielding exceptional warmth.",
+            "typical_regions": [
+                "Himalayas",
+                "Andes",
+                "Mongolia"
+            ],
+            "climate": "High Altitude, Mountain, Cold",
+            "sources": [
+                {
+                    "source_name": "Goat",
+                    "animal_scientific_name": "Capra hircus",
+                    "common_regions": [
+                        "Himalayas",
+                        "Mongolia",
+                        "Turkey",
+                        "South Africa"
+                    ],
+                    "wool_types": [
+                        {
+                            "id": "wool_012",
+                            "name": "Cashmere Wool",
+                            "category": "Luxury Wool",
+                            "source": "Goat",
+                            "animal_breed": "Changthangi Goat",
+                            "origin_country": "India",
+                            "origin_state_or_region": "Jammu & Kashmir / Ladakh",
+                            "geographic_coordinates": "34.1491, 77.5750",
+                            "climate_type": "Mountain / Cold Desert",
+                            "fiber_diameter_microns": 14,
+                            "fiber_quality": "Fine",
+                            "staple_length_mm": 40,
+                            "natural_color": "White, Light Brown",
+                            "main_use": "Shawl",
+                            "cultural_significance": "Iconic Kashmiri Pashmina weaving",
+                            "sustainability_type": "Heritage"
+                        },
+                        {
+                            "id": "wool_013",
+                            "name": "Mohair Wool",
+                            "category": "Luxury Wool",
+                            "source": "Goat",
+                            "animal_breed": "Angora Goat",
+                            "origin_country": "South Africa",
+                            "origin_state_or_region": "Karoo",
+                            "climate_type": "Semi-Arid",
+                            "fiber_diameter_microns": 30,
+                            "fiber_quality": "Medium",
+                            "staple_length_mm": 120,
+                            "natural_color": "White",
+                            "main_use": "Textile",
+                            "sustainability_type": "Commercial"
+                        }
+                    ]
+                },
+                {
+                    "source_name": "Alpaca",
+                    "animal_scientific_name": "Vicugna pacos",
+                    "common_regions": [
+                        "Andes",
+                        "Peru",
+                        "Bolivia"
+                    ],
+                    "wool_types": [
+                        {
+                            "id": "wool_014",
+                            "name": "Alpaca Wool",
+                            "category": "Luxury Wool",
+                            "source": "Alpaca",
+                            "animal_breed": "Huacaya / Suri",
+                            "origin_country": "Peru",
+                            "origin_state_or_region": "Andes",
+                            "climate_type": "High Altitude",
+                            "fiber_diameter_microns": 26,
+                            "fiber_quality": "Fine",
+                            "staple_length_mm": 80,
+                            "natural_color": "Various",
+                            "main_use": "Clothing",
+                            "cultural_significance": "Integral to Incan textiles",
+                            "sustainability_type": "Traditional"
+                        },
+                        {
+                            "id": "wool_015",
+                            "name": "Baby Alpaca Wool",
+                            "category": "Luxury Wool",
+                            "source": "Alpaca",
+                            "animal_breed": "Huacaya / Suri",
+                            "origin_country": "Peru",
+                            "origin_state_or_region": "Andes",
+                            "climate_type": "High Altitude",
+                            "fiber_diameter_microns": 22,
+                            "fiber_quality": "Fine",
+                            "staple_length_mm": 70,
+                            "natural_color": "White, Fawn",
+                            "main_use": "Clothing",
+                            "sustainability_type": "Commercial"
+                        }
+                    ]
+                },
+                {
+                    "source_name": "Camel",
+                    "animal_scientific_name": "Camelus bactrianus",
+                    "common_regions": [
+                        "Mongolia",
+                        "China"
+                    ],
+                    "wool_types": [
+                        {
+                            "id": "wool_016",
+                            "name": "Camel Wool",
+                            "category": "Luxury Wool",
+                            "source": "Camel",
+                            "animal_breed": "Bactrian Camel",
+                            "origin_country": "Mongolia",
+                            "origin_state_or_region": "Gobi Desert",
+                            "climate_type": "Arid / Cold",
+                            "fiber_diameter_microns": 20,
+                            "fiber_quality": "Fine",
+                            "staple_length_mm": 50,
+                            "natural_color": "Golden Brown",
+                            "main_use": "Clothing",
+                            "sustainability_type": "Traditional"
+                        }
+                    ]
+                },
+                {
+                    "source_name": "Yak",
+                    "animal_scientific_name": "Bos grunniens",
+                    "common_regions": [
+                        "Tibet",
+                        "Himalayas",
+                        "Ladakh"
+                    ],
+                    "wool_types": [
+                        {
+                            "id": "wool_017",
+                            "name": "Yak Wool",
+                            "category": "Luxury Wool",
+                            "source": "Yak",
+                            "animal_breed": "Domestic Yak",
+                            "origin_country": "India",
+                            "origin_state_or_region": "Ladakh",
+                            "geographic_coordinates": "34.1526, 77.5771",
+                            "climate_type": "Cold Desert / Mountain",
+                            "fiber_diameter_microns": 18,
+                            "fiber_quality": "Fine",
+                            "staple_length_mm": 40,
+                            "natural_color": "Dark Brown, Black",
+                            "main_use": "Shawl",
+                            "cultural_significance": "Crucial winter weaving for trans-Himalayan nomads",
+                            "sustainability_type": "Traditional"
+                        }
+                    ]
+                },
+                {
+                    "source_name": "Rabbit",
+                    "animal_scientific_name": "Oryctolagus cuniculus domesticus",
+                    "common_regions": [
+                        "China",
+                        "Europe",
+                        "South America"
+                    ],
+                    "wool_types": [
+                        {
+                            "id": "wool_018",
+                            "name": "Angora Wool",
+                            "category": "Luxury Wool",
+                            "source": "Rabbit",
+                            "animal_breed": "Angora Rabbit",
+                            "origin_country": "China",
+                            "origin_state_or_region": "Various",
+                            "climate_type": "Temperate",
+                            "fiber_diameter_microns": 12,
+                            "fiber_quality": "Fine",
+                            "staple_length_mm": 60,
+                            "natural_color": "White",
+                            "main_use": "Clothing",
+                            "sustainability_type": "Commercial"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "cat_006",
+            "name": "Organic Wool",
+            "description": "Wool produced without synthetic chemicals, prioritizing animal welfare and sustainable land management.",
+            "typical_regions": [
+                "Argentina",
+                "New Zealand",
+                "USA"
+            ],
+            "climate": "Various",
+            "sources": [
+                {
+                    "source_name": "Sheep",
+                    "animal_scientific_name": "Ovis aries",
+                    "common_regions": [
+                        "Argentina",
+                        "New Zealand",
+                        "USA"
+                    ],
+                    "wool_types": [
+                        {
+                            "id": "wool_019",
+                            "name": "Organic Merino Wool",
+                            "category": "Organic Wool",
+                            "source": "Sheep",
+                            "animal_breed": "Merino",
+                            "origin_country": "Argentina",
+                            "origin_state_or_region": "Patagonia",
+                            "climate_type": "Semi-Arid / Cold",
+                            "fiber_diameter_microns": 20,
+                            "fiber_quality": "Fine",
+                            "staple_length_mm": 75,
+                            "natural_color": "White",
+                            "main_use": "Clothing",
+                            "sustainability_type": "Organic"
+                        },
+                        {
+                            "id": "wool_020",
+                            "name": "Organic Sheep Wool",
+                            "category": "Organic Wool",
+                            "source": "Sheep",
+                            "animal_breed": "Mixed Crossbreeds",
+                            "origin_country": "New Zealand",
+                            "origin_state_or_region": "South Island",
+                            "climate_type": "Moderate",
+                            "fiber_diameter_microns": 28,
+                            "fiber_quality": "Medium",
+                            "staple_length_mm": 100,
+                            "natural_color": "White",
+                            "main_use": "Textile",
+                            "sustainability_type": "Organic"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

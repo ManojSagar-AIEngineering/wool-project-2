@@ -1,0 +1,527 @@
+.checkoutPage {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    color: #e2e8f0;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 1rem;
+}
+
+.header h1 {
+    font-size: 1.8rem;
+    margin: 0;
+}
+
+.stepper {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.step {
+    font-size: 0.95rem;
+    color: #64748b;
+    font-weight: 500;
+}
+
+.activeStep {
+    color: #D87D4A;
+    font-weight: 600;
+}
+
+.stepLine {
+    height: 2px;
+    width: 30px;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.checkoutLayout {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 2.5rem;
+    align-items: start;
+}
+
+/* Forms */
+.formSection {
+    background: rgba(30, 41, 59, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 2rem;
+}
+
+.sectionTitle {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 0 0 1.5rem 0;
+    font-size: 1.25rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    padding-bottom: 1rem;
+}
+
+.guestNotice {
+    background: rgba(59, 130, 246, 0.1);
+    color: #60a5fa;
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+}
+
+.guestNotice a {
+    color: #93c5fd;
+    font-weight: 500;
+}
+
+.oneClickBanner {
+    background: rgba(216, 125, 74, 0.1);
+    border: 1px solid rgba(216, 125, 74, 0.3);
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.oneClickBanner p {
+    margin: 0;
+    color: #e2e8f0;
+    font-size: 0.95rem;
+}
+
+.oneClickBtn {
+    background: #D87D4A;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    align-self: flex-start;
+    transition: all 0.2s;
+}
+
+.oneClickBtn:hover {
+    background: #c26e3f;
+    transform: translateY(-2px);
+}
+
+.grid2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.grid3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+}
+
+.inputGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+}
+
+.saveAddressCheck {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.saveAddressCheck label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #cbd5e1;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+.inputGroup label {
+    font-size: 0.9rem;
+    color: #94a3b8;
+}
+
+.inputGroup input,
+.paySelect select {
+    background: #0f172a;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    padding: 0.8rem 1rem;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    transition: border-color 0.2s;
+    outline: none;
+}
+
+.inputGroup input:focus,
+.paySelect select:focus {
+    border-color: #D87D4A;
+}
+
+.subTitle {
+    margin: 2rem 0 1rem;
+    font-size: 1.1rem;
+    color: #cbd5e1;
+}
+
+/* Shipping Options */
+.shippingOptions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+}
+
+.shipOption {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.shipOption:hover {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.selectedOpt {
+    border-color: #D87D4A;
+    background: rgba(216, 125, 74, 0.05);
+}
+
+.shipOption div {
+    flex: 1;
+}
+
+.shipOption h4 {
+    margin: 0 0 0.25rem 0;
+    font-size: 1rem;
+}
+
+.shipOption p {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #94a3b8;
+}
+
+.shipPrice {
+    font-weight: 600;
+}
+
+.continueBtn {
+    width: 100%;
+    padding: 1rem;
+    background: #D87D4A;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.continueBtn:hover {
+    background: #c26e3f;
+}
+
+.errorBanner {
+    background: rgba(239, 68, 68, 0.1);
+    color: #ef4444;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+/* Payment Section */
+.paymentHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.backLink {
+    background: none;
+    border: none;
+    color: #D87D4A;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.paymentMethodsGrid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+}
+
+.payMethodBtn {
+    background: #0f172a;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #cbd5e1;
+    padding: 0.75rem 1.25rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.payMethodBtn.activeMethod {
+    background: #D87D4A;
+    color: white;
+    border-color: #D87D4A;
+}
+
+.paymentDetailsBox {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    min-height: 150px;
+}
+
+.upiApps {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.upiAppIcon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    color: #94a3b8;
+}
+
+.upiAppIcon img {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: white;
+    padding: 4px;
+}
+
+.paySelect {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.paySelect select {
+    width: 100%;
+}
+
+.placeOrderBtn {
+    width: 100%;
+    padding: 1.1rem;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    transition: all 0.2s;
+}
+
+.placeOrderBtn:hover:not(:disabled) {
+    background: #43A047;
+    transform: translateY(-2px);
+}
+
+.placeOrderBtn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.secureText {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    color: #64748b;
+    font-size: 0.85rem;
+}
+
+/* Sidebar */
+.summarySidebar {
+    background: rgba(30, 41, 59, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 1.5rem;
+    position: sticky;
+    top: 100px;
+}
+
+.summarySidebar h3 {
+    margin: 0 0 1.5rem 0;
+    font-size: 1.2rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 1rem;
+}
+
+.summaryItems {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-height: 350px;
+    overflow-y: auto;
+    margin-bottom: 1.5rem;
+    padding-right: 0.5rem;
+}
+
+.sItem {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.sItem img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+    background: #0f172a;
+}
+
+.sItemInfo {
+    flex: 1;
+}
+
+.sItemInfo h4 {
+    margin: 0 0 0.25rem 0;
+    font-size: 0.95rem;
+}
+
+.sItemInfo span {
+    font-size: 0.85rem;
+    color: #94a3b8;
+}
+
+.sItemPrice {
+    font-weight: 500;
+}
+
+.summaryTotals {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 1.5rem;
+}
+
+.sRow {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.75rem;
+    color: #cbd5e1;
+}
+
+.sDiscount {
+    color: #4CAF50;
+}
+
+.sFinal {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px dashed rgba(255, 255, 255, 0.1);
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: white;
+}
+
+/* Success */
+.successContainer {
+    max-width: 600px;
+    margin: 4rem auto;
+    text-align: center;
+    background: rgba(30, 41, 59, 0.4);
+    padding: 3rem;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.successIcon {
+    color: #4CAF50;
+    margin-bottom: 1.5rem;
+}
+
+.successContainer h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.orderId {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    display: inline-block;
+    font-family: monospace;
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+.orderMsg {
+    color: #94a3b8;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.successActions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.btnPrimary,
+.btnSecondary {
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    border: none;
+    font-size: 1rem;
+}
+
+.btnPrimary {
+    background: #D87D4A;
+    color: white;
+}
+
+.btnSecondary {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+@media (max-width: 900px) {
+    .checkoutLayout {
+        grid-template-columns: 1fr;
+    }
+
+    .summarySidebar {
+        order: -1;
+        position: static;
+    }
+}

@@ -1,0 +1,236 @@
+.page {
+    padding: 24px;
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-height: calc(100vh - 70px);
+}
+
+.header {
+    margin-bottom: 8px;
+}
+
+.pageTitle {
+    font-size: 2rem;
+    color: var(--text);
+    margin: 0 0 8px 0;
+}
+
+.pageSub {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    margin: 0;
+    max-width: 800px;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 24px;
+    flex: 1;
+}
+
+/* Sidebar / List */
+.sidebar {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.sidebarHeader {
+    padding: 20px;
+    border-bottom: 1px solid var(--border);
+    background: var(--bg-hover);
+}
+
+.filterLabel {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+}
+
+.regionSelect {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface);
+    color: var(--text);
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.2s;
+}
+
+.regionSelect:focus {
+    border-color: #5C8FDB;
+}
+
+.producerList {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.producerCard {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.producerCard:hover,
+.producerCard.activeCard {
+    border-color: #5C8FDB;
+    background: var(--surface);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.pName {
+    font-weight: 600;
+    font-size: 1.05rem;
+    margin: 0 0 4px 0;
+    color: var(--text);
+}
+
+.pStore {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin: 0 0 8px 0;
+}
+
+.pMeta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 12px;
+}
+
+.pLoc {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.pTags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.tag {
+    background: var(--bg-hover);
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    color: var(--text);
+}
+
+.directionsBtn {
+    margin-top: 12px;
+    width: 100%;
+    padding: 8px;
+    background: #5C8FDB;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    transition: background 0.2s;
+}
+
+.directionsBtn:hover {
+    background: #4A75B5;
+}
+
+/* Map Area */
+.mapWrapper {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    min-height: 500px;
+}
+
+/* Leaflet Overrides */
+:global(.leaflet-container) {
+    height: 100%;
+    width: 100%;
+    z-index: 10;
+    background: #1e1e24;
+    /* Darker bg for map tiles if they load slow */
+}
+
+/* Dark mode tile filter trick if needed, optional */
+/* :global(.leaflet-tile) { filter: invert(100%) hue-rotate(180deg) brightness(95%) contrast(90%); } */
+
+.popupContent {
+    text-align: center;
+}
+
+.popupName {
+    font-weight: 600;
+    margin: 0 0 4px 0;
+    font-size: 1.05rem;
+}
+
+.popupStore {
+    color: #666;
+    margin: 0 0 10px 0;
+    font-size: 0.9rem;
+}
+
+.popupBtn {
+    background: #D87D4A;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+.popupDirections {
+    background: transparent;
+    border: 1px solid #5C8FDB;
+    color: #5C8FDB;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    margin-left: 8px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+@media (max-width: 900px) {
+    .layout {
+        grid-template-columns: 1fr;
+        grid-template-rows: 400px 500px;
+    }
+
+    .mapWrapper {
+        grid-row: 1;
+        /* Map on top in mobile */
+    }
+}

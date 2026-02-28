@@ -1,0 +1,334 @@
+.footer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-top: 100px;
+    font-family: 'Inter', sans-serif;
+    border-top: 1px solid var(--border);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Very subtle background glow behind footer */
+.footer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 800px;
+    height: 400px;
+    background: radial-gradient(ellipse at top, rgba(255, 255, 255, 0.02) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* ── Help & Subscribe Combined Row ───────────────── */
+.topBand {
+    position: relative;
+    z-index: 1;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 24px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    border-bottom: 1px solid var(--border);
+}
+
+.helpContent {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.helpTitle {
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--text);
+    line-height: 1.3;
+}
+
+.subscribeContent {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.subscribeTitle {
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--text-secondary);
+    line-height: 1.4;
+}
+
+.subscribeForm {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    position: relative;
+}
+
+.subscribeInput {
+    flex: 1;
+    padding: 16px 24px;
+    padding-right: 130px;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid var(--border);
+    border-radius: 40px;
+    font-size: 15px;
+    color: var(--text);
+    outline: none;
+    transition: var(--transition);
+}
+
+.subscribeInput:focus {
+    border-color: var(--border-strong);
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.subscribeInput::placeholder {
+    color: var(--text-muted);
+}
+
+.subscribeSubmit {
+    position: absolute;
+    right: 6px;
+    top: 6px;
+    bottom: 6px;
+    padding: 0 24px;
+    background: var(--text);
+    color: var(--bg);
+    border: none;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.subscribeSubmit:hover {
+    background: var(--text-secondary);
+}
+
+
+/* ── Main Links ────────────────── */
+.mainBand {
+    position: relative;
+    z-index: 1;
+}
+
+.mainInner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 24px 60px;
+}
+
+.gridContainer {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr 1.5fr;
+    gap: 40px;
+}
+
+.appColumn {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.appLogo {
+    font-family: 'Outfit', sans-serif;
+    font-size: 26px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text);
+    letter-spacing: -0.02em;
+}
+
+.logoMark {
+    font-size: 28px;
+}
+
+.logoText {
+    color: var(--accent);
+}
+
+.appDesc {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.6;
+    max-width: 250px;
+    margin-bottom: 8px;
+}
+
+.downloadBtn {
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 30px;
+    padding: 12px 24px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.downloadBtn:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: var(--text-muted);
+}
+
+.linksColumn {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.columnTitle {
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 4px;
+    color: var(--text);
+}
+
+.footerLink {
+    font-size: 14px;
+    color: var(--text-muted);
+    transition: var(--transition);
+    width: fit-content;
+}
+
+.footerLink:hover {
+    color: var(--text);
+}
+
+.socialRow {
+    display: flex;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.socialIcon {
+    color: var(--text-muted);
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.socialIcon:hover {
+    color: var(--text);
+    border-color: var(--border-strong);
+    background: rgba(255, 255, 255, 0.06);
+    transform: translateY(-2px);
+}
+
+/* Legal Bar */
+.legalBar {
+    padding: 32px 24px;
+    border-top: 1px solid var(--border);
+}
+
+.legalInner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.regionInfo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.sustainTag {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--success-light);
+    padding: 6px 14px;
+    border-radius: 20px;
+    background: rgba(76, 175, 80, 0.1);
+}
+
+.separator {
+    color: var(--border-strong);
+}
+
+.legalLinks {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 13px;
+    color: var(--text-muted);
+    flex-wrap: wrap;
+}
+
+.legalLink {
+    transition: var(--transition);
+}
+
+.legalLink:hover {
+    color: var(--text);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .topBand {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}
+
+@media (max-width: 900px) {
+    .gridContainer {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+
+    .appColumn {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 600px) {
+    .gridContainer {
+        grid-template-columns: 1fr;
+    }
+
+    .legalInner {
+        flex-direction: column-reverse;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .legalLinks {
+        justify-content: center;
+    }
+
+    .regionInfo {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}

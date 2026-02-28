@@ -1,0 +1,80 @@
+:root {
+  /* Earthy & Modern Palette - Light Mode */
+  --color-primary: #5D4037; /* Deep Brown (Wool/Earth) */
+  --color-secondary: #8D6E63; /* Warm Taupe */
+  --color-accent: #D87D4A; /* Terracotta (Craft/Vibrancy) */
+  --color-success: #388E3C; /* Forest Green (Nature/Growth) */
+  --color-background: #FDFBF7; /* Warm Off-White (Paper/Canvas) */
+  --color-surface: #FFFFFF; /* Pure White */
+  --color-text-primary: #1F1F1F; /* Charcoal */
+  --color-text-secondary: #5F5F5F; /* Grey */
+  --color-border: #E0E0E0;
+
+  /* Gradients */
+  --gradient-primary: linear-gradient(135deg, #5D4037 0%, #8D6E63 100%);
+  --gradient-accent: linear-gradient(135deg, #D87D4A 0%, #E64A19 100%);
+
+  /* Typography */
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Spacing & Layout */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 24px;
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
+  --shadow-lg: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+[data-theme='dark'] {
+  /* Earthy & Modern Palette - Dark Mode */
+  --color-primary: #A1887F; /* Lighter Brown */
+  --color-secondary: #6D4C41;
+  --color-accent: #FFAB91; /* Soft Terracotta */
+  --color-success: #81C784;
+  --color-background: #121212; /* Deep Dark */
+  --color-surface: #1E1E1E; /* Dark Surface */
+  --color-text-primary: #E0E0E0;
+  --color-text-secondary: #B0B0B0;
+  --color-border: #333333;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+button {
+  font-family: var(--font-body);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-secondary);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}

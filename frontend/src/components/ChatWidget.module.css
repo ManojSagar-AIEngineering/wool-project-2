@@ -1,0 +1,233 @@
+.widgetWrapper {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 9999;
+}
+
+.fab {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: white;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(216, 125, 74, 0.4);
+    transition: all 0.3s ease;
+}
+
+.fab:hover {
+    transform: scale(1.05);
+    background: var(--primary-hover);
+}
+
+.chatWindow {
+    width: 350px;
+    height: 500px;
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: height 0.3s ease;
+}
+
+.minimized {
+    height: 60px !important;
+}
+
+.chatHeader {
+    padding: 1rem;
+    background: var(--primary);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.headInfo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.headInfo h4 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.headInfo span {
+    font-size: 0.75rem;
+    opacity: 0.9;
+}
+
+.headActions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.headActions button {
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+    opacity: 0.8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.headActions button:hover {
+    opacity: 1;
+}
+
+.messagesArea {
+    flex: 1;
+    overflow-y: auto;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    background: var(--bg);
+}
+
+.emptyMsg {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-top: 2rem;
+}
+
+.msgRow {
+    display: flex;
+    align-items: flex-end;
+    gap: 0.5rem;
+    max-width: 85%;
+}
+
+.msgLeft {
+    align-self: flex-start;
+}
+
+.msgRight {
+    align-self: flex-end;
+    flex-direction: row-reverse;
+}
+
+.avatar {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--bg-elevated);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    border: 1px solid var(--border);
+}
+
+.msgBubble {
+    padding: 0.75rem 1rem;
+    border-radius: 12px;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    position: relative;
+}
+
+.bubbleMe {
+    background: var(--primary);
+    color: white;
+    border-bottom-right-radius: 2px;
+}
+
+.bubbleBot {
+    background: var(--bg-elevated);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-bottom-left-radius: 2px;
+}
+
+.bubbleAdmin {
+    background: rgba(92, 143, 219, 0.15);
+    color: var(--text);
+    border: 1px solid rgba(92, 143, 219, 0.3);
+    border-bottom-left-radius: 2px;
+}
+
+.msgTime {
+    font-size: 0.65rem;
+    opacity: 0.7;
+    margin-top: 0.25rem;
+    text-align: right;
+}
+
+.bubbleMe .msgTime {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.inputArea {
+    border-top: 1px solid var(--border);
+    padding: 0.75rem;
+    display: flex;
+    gap: 0.5rem;
+    background: var(--bg-elevated);
+}
+
+.inputArea input {
+    flex: 1;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    padding: 0.6rem 1rem;
+    border-radius: 20px;
+    font-family: inherit;
+    color: var(--text);
+    outline: none;
+}
+
+.inputArea input:focus {
+    border-color: var(--primary);
+}
+
+.inputArea button {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: white;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.inputArea button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+@media (max-width: 480px) {
+    .chatWindow {
+        width: 100%;
+        height: 100vh;
+        bottom: 0;
+        right: 0;
+        border-radius: 0;
+    }
+
+    .widgetWrapper {
+        bottom: 0;
+        right: 0;
+    }
+
+    .minimized {
+        height: 60px !important;
+    }
+}

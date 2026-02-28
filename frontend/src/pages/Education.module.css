@@ -1,0 +1,269 @@
+.page {
+    min-height: calc(100vh - 70px);
+    display: flex;
+    flex-direction: column;
+}
+
+.hero {
+    background: linear-gradient(to right, #111827, #1f2937);
+    color: white;
+    padding: 80px 24px;
+    text-align: center;
+    border-bottom: 4px solid #D87D4A;
+}
+
+.heroInner {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.eyebrow {
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #F59E0B;
+    margin-bottom: 16px;
+    display: block;
+}
+
+.pageTitle {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin: 0 0 16px 0;
+    font-weight: 800;
+}
+
+.pageSub {
+    font-size: 1.1rem;
+    color: #9ca3af;
+    line-height: 1.6;
+}
+
+.inner {
+    flex: 1;
+}
+
+.section {
+    padding: 64px 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.graySection {
+    background: var(--surface);
+    max-width: none;
+    padding: 64px 24px;
+}
+
+.graySection>div {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.secHeader {
+    margin-bottom: 40px;
+}
+
+.secTitle {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.8rem;
+    color: var(--text);
+    margin: 0 0 8px 0;
+}
+
+.secSub {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+/* Video Player */
+.videoPlayer {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #000;
+    margin-bottom: 40px;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.videoPlayer iframe {
+    width: 100%;
+    height: 100%;
+}
+
+.closeVideo {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    backdrop-filter: blur(4px);
+    transition: background 0.2s;
+}
+
+.closeVideo:hover {
+    background: rgba(0, 0, 0, 0.9);
+}
+
+/* Video Grid */
+.videoGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 24px;
+}
+
+.videoCard {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.videoCard:hover {
+    transform: translateY(-4px);
+    border-color: #5C8FDB;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.thumbWrap {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+}
+
+.thumb {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.videoCard:hover .thumb {
+    transform: scale(1.05);
+}
+
+.playOverlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.videoCard:hover .playOverlay {
+    opacity: 1;
+}
+
+.duration {
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    font-size: 0.75rem;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.videoInfo {
+    padding: 20px;
+}
+
+.vTitle {
+    font-size: 1.1rem;
+    margin: 0 0 8px 0;
+    color: var(--text);
+}
+
+.vDesc {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Innovations Grid */
+.innovationGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 32px;
+}
+
+.invCard {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 32px;
+    transition: all 0.2s;
+}
+
+.invCard:hover {
+    border-color: #D87D4A;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+.iIconWrap {
+    width: 56px;
+    height: 56px;
+    background: rgba(216, 125, 74, 0.1);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.iIcon {
+    color: #D87D4A;
+    width: 28px;
+    height: 28px;
+}
+
+.iTitle {
+    font-size: 1.2rem;
+    margin: 0 0 12px 0;
+    color: var(--text);
+}
+
+.iText {
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin: 0 0 24px 0;
+}
+
+.iBtn {
+    background: none;
+    border: none;
+    color: #D87D4A;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: opacity 0.2s;
+}
+
+.iBtn:hover {
+    opacity: 0.8;
+}

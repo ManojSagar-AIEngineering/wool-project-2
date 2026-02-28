@@ -1,0 +1,293 @@
+.page {
+    min-height: 100vh;
+    padding: 2rem 1rem;
+    background: var(--bg-body);
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.backBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--text-muted);
+    text-decoration: none;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+    transition: var(--transition);
+}
+
+.backBtn:hover {
+    color: var(--primary);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.title {
+    font-size: 1.75rem;
+    color: var(--text);
+}
+
+.statusBadge {
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.feedback {
+    padding: 1rem;
+    border-radius: var(--radius-sm);
+    margin-bottom: 1.5rem;
+}
+
+.fb_success {
+    background: rgba(76, 175, 80, 0.1);
+    color: #4CAF50;
+    border: 1px solid rgba(76, 175, 80, 0.2);
+}
+
+.fb_error {
+    background: rgba(244, 67, 54, 0.1);
+    color: #f44336;
+    border: 1px solid rgba(244, 67, 54, 0.2);
+}
+
+.timelineCard,
+.detailsCard {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.cardTitle {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    color: var(--text);
+}
+
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    position: relative;
+    padding-left: 1rem;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    top: 10px;
+    bottom: 10px;
+    left: 23px;
+    width: 2px;
+    background: var(--border);
+    z-index: 1;
+}
+
+.timelineItem {
+    display: flex;
+    gap: 1rem;
+    position: relative;
+    z-index: 2;
+}
+
+.timelineIcon {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg-body);
+    box-shadow: 0 0 0 4px var(--bg-card);
+}
+
+.timelineContent {
+    flex: 1;
+    padding-top: 4px;
+}
+
+.timelineStatus {
+    font-weight: 600;
+    font-size: 1rem;
+    color: var(--text);
+}
+
+.timelineDate {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin: 0.25rem 0;
+}
+
+.timelineNote {
+    font-size: 0.9rem;
+    color: var(--text);
+    background: rgba(255, 255, 255, 0.03);
+    padding: 0.5rem;
+    border-radius: 4px;
+    margin-top: 0.25rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.itemRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.itemRow h4 {
+    font-size: 1rem;
+    margin-bottom: 0.25rem;
+}
+
+.itemRow p {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.itemTotals {
+    text-align: right;
+}
+
+.itemTotals strong {
+    display: block;
+    margin-top: 0.25rem;
+    font-size: 1.1rem;
+    color: var(--text);
+}
+
+.detailsCard p {
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin-bottom: 0.5rem;
+}
+
+.actionsBox {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.dangerBtn,
+.warningBtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: var(--transition);
+}
+
+.dangerBtn {
+    background: rgba(239, 68, 68, 0.1);
+    color: #ef4444;
+    border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.dangerBtn:hover {
+    background: rgba(239, 68, 68, 0.2);
+}
+
+.warningBtn {
+    background: rgba(245, 158, 11, 0.1);
+    color: #F59E0B;
+    border: 1px solid rgba(245, 158, 11, 0.2);
+}
+
+.warningBtn:hover {
+    background: rgba(245, 158, 11, 0.2);
+}
+
+.actionForm {
+    background: var(--bg-card);
+    padding: 1.5rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+}
+
+.actionTitle {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.actionInput {
+    width: 100%;
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 0.75rem;
+    color: var(--text);
+    margin-bottom: 1rem;
+    font-family: inherit;
+    resize: vertical;
+}
+
+.actionFormKeys {
+    display: flex;
+    gap: 1rem;
+}
+
+.submitBtn {
+    background: var(--primary);
+    color: white;
+    padding: 0.6rem 1.25rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.cancelFormBtn {
+    background: transparent;
+    color: var(--text-muted);
+    border: 1px solid var(--border);
+    padding: 0.6rem 1.25rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.infoBanner,
+.disputeBanner {
+    padding: 1rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.95rem;
+}
+
+.infoBanner {
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text-muted);
+}
+
+.disputeBanner {
+    background: rgba(225, 29, 72, 0.1);
+    color: #e11d48;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}

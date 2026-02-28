@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WoolBazaar - The Global Wool Marketplace</title>
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'en,kn,mr,te',
+        autoDisplay: false,
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+      }, 'google_translate_element');
+    }
+  </script>
+  <script type="text/javascript"
+    src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  <!-- Razorpay Payment Gateway Script -->
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  <style>
+    /* Kill the Google Translate Banner aggressively */
+    html,
+    body {
+      top: 0px !important;
+      margin-top: 0px !important;
+      position: static !important;
+    }
+
+    /* The iframe itself has both classes, so do not use a descendant selector */
+    iframe.goog-te-banner-frame,
+    .goog-te-banner-frame.skiptranslate {
+      display: none !important;
+    }
+
+    #goog-gt-tt,
+    .goog-te-balloon-frame {
+      display: none !important;
+      visibility: hidden !important;
+    }
+
+    .goog-te-spinner-pos {
+      display: none !important;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+  <script>
+    // Aggressively destroy the Google Translate Top Bar
+    const nukeGoogleUI = () => {
+      // Destroy the banner iframe and its parent container
+      const iframes = document.querySelectorAll('iframe.goog-te-banner-frame');
+      iframes.forEach(iframe => {
+        iframe.style.setProperty('display', 'none', 'important');
+        iframe.style.setProperty('visibility', 'hidden', 'important');
+        if (iframe.parentElement && iframe.parentElement.classList.contains('skiptranslate') && iframe.parentElement.id !== 'google_translate_element') {
+          iframe.parentElement.style.setProperty('display', 'none', 'important');
+          iframe.parentElement.style.setProperty('height', '0px', 'important');
+        }
+      });
+
+      // Remove the top padding Google forces on the body/html
+      if (document.body.style.top !== '0px' && document.body.style.top !== '') {
+        document.body.style.top = '0px';
+      }
+      if (document.body.style.position !== 'static' && document.body.style.position !== '') {
+        document.body.style.position = 'static';
+      }
+      if (document.documentElement.style.top !== '0px' && document.documentElement.style.top !== '') {
+        document.documentElement.style.top = '0px';
+      }
+      if (document.body.style.marginTop !== '0px' && document.body.style.marginTop !== '') {
+        document.body.style.marginTop = '0px';
+      }
+
+      // Hide tooltip frames
+      const balloon = document.getElementById('goog-gt-tt');
+      if (balloon) balloon.style.display = 'none';
+    };
+
+    // Run aggressively early
+    nukeGoogleUI();
+
+    // Fallback: poll every 100ms for the first 5 seconds, then every 1 second
+    let ticks = 0;
+    const interval = setInterval(() => {
+      nukeGoogleUI();
+      ticks++;
+      if (ticks > 50) {
+        clearInterval(interval);
+        setInterval(nukeGoogleUI, 1000); // Slow down polling
+      }
+    }, 100);
+
+    // Also use MutationObserver as a backup
+    const observer = new MutationObserver(nukeGoogleUI);
+    observer.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['style'] });
+    observer.observe(document.documentElement, { attributes: true, attributeFilter: ['style'] });
+  </script>
+</body>
+
+</html>

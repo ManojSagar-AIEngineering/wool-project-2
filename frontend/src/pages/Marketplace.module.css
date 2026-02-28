@@ -1,0 +1,511 @@
+.page {
+    min-height: 100vh;
+    padding-top: var(--nav-height);
+    background: var(--bg);
+}
+
+.inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 36px 24px 80px;
+}
+
+/* Header & Search Bar */
+.headerArea {
+    margin-bottom: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+}
+
+.pageTitle {
+    font-size: 32px;
+    font-weight: 900;
+    color: var(--text);
+    background: linear-gradient(135deg, #fff, var(--text-muted));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.searchContainer {
+    position: relative;
+    width: 100%;
+    max-width: 760px;
+    z-index: 100;
+}
+
+.searchBox {
+    display: flex;
+    align-items: center;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 6px 6px 6px 16px;
+    transition: var(--transition);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.searchBox:focus-within {
+    border-color: var(--accent);
+    box-shadow: 0 4px 24px rgba(216, 125, 74, 0.15);
+}
+
+.searchIcon {
+    color: var(--text-muted);
+    flex-shrink: 0;
+}
+
+.searchInput {
+    flex: 1;
+    min-width: 0;
+    background: none;
+    border: none;
+    padding: 10px 12px;
+    font-size: 16px;
+    color: var(--text);
+    outline: none;
+    font-family: inherit;
+}
+
+.clearBtn {
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    padding: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.clearBtn:hover {
+    color: var(--text);
+}
+
+.filterToggle {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--border);
+    padding: 8px 14px;
+    border-radius: 18px;
+    color: var(--text-muted);
+    font-size: 14px;
+    cursor: pointer;
+    margin: 0 8px;
+    transition: var(--transition);
+}
+
+.filterToggle:hover {
+    color: var(--text);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.searchBtn {
+    background: linear-gradient(135deg, var(--accent), #c55d2a);
+    border: none;
+    padding: 10px 24px;
+    border-radius: 18px;
+    color: #fff;
+    font-weight: 700;
+    font-size: 15px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.searchBtn:hover {
+    transform: scale(1.02);
+}
+
+/* Suggestions Dropdown */
+.suggestions {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 8px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+.sugItem {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.sugItem:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.sugIcon {
+    color: var(--text-disabled);
+}
+
+.sugTagBadge {
+    font-size: 10px;
+    font-weight: 700;
+    background: rgba(216, 125, 74, 0.15);
+    color: var(--accent);
+    padding: 2px 6px;
+    border-radius: 6px;
+    text-transform: uppercase;
+}
+
+.sugText {
+    font-size: 14px;
+    color: var(--text);
+}
+
+/* Advanced Filters Panel */
+.filterPanel {
+    width: 100%;
+    max-width: 760px;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px;
+    overflow: hidden;
+}
+
+.filterGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 16px;
+}
+
+.fGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.fGroup label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.fGroup select,
+.fGroup input {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--border);
+    padding: 10px 12px;
+    border-radius: 8px;
+    color: var(--text);
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+}
+
+.fGroup select:focus,
+.fGroup input:focus {
+    border-color: var(--accent);
+}
+
+.fRow {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.fRow input {
+    width: 100%;
+    min-width: 0;
+}
+
+.fRow span {
+    color: var(--text-muted);
+}
+
+.filterActions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.fClearBtn {
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    font-size: 13px;
+    cursor: pointer;
+    padding: 6px 12px;
+}
+
+.fClearBtn:hover {
+    color: var(--text);
+}
+
+/* Common Shared UI elements */
+.stars {
+    color: #F59E0B;
+    font-size: 13px;
+}
+
+.stars small {
+    color: var(--text-disabled);
+    margin-left: 4px;
+}
+
+/* Product Cards (Grid & Rails) */
+.pCard {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.2s;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 220px;
+}
+
+.pCard:hover {
+    border-color: rgba(216, 125, 74, 0.4);
+}
+
+.pImgWrap {
+    position: relative;
+    height: 160px;
+    background: #0e0e0e;
+}
+
+.pImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.pPlaceholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-disabled);
+}
+
+.pBadges {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    display: flex;
+    gap: 4px;
+}
+
+.badgeSm {
+    font-size: 10px;
+    font-weight: 700;
+    color: #fff;
+    padding: 2px 6px;
+    border-radius: 8px;
+}
+
+.pBody {
+    padding: 14px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.pTitle {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 2px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.pCat {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-bottom: 10px;
+}
+
+.pMeta {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.pPrice {
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--accent);
+}
+
+/* Results Grid */
+.resultsArea {
+    margin-top: 20px;
+}
+
+.resultsHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+}
+
+.resultsHeader h2 {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.resultsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.emptyState {
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--text-muted);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Discovery Rails */
+.discoveryArea {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    margin-top: 20px;
+}
+
+.rail {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.railHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.railTitle {
+    font-size: 20px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.railSub {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-left: auto;
+}
+
+.iconAi {
+    color: #A855F7;
+}
+
+.iconHot {
+    color: #ef4444;
+}
+
+.iconRecent {
+    color: #3b82f6;
+}
+
+.viewAllBtn {
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.viewAllBtn:hover {
+    color: var(--accent);
+}
+
+/* Horizontal scrolling for rails */
+.railScroll {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    padding-bottom: 12px;
+    padding-right: 24px;
+    scroll-snap-type: x mandatory;
+}
+
+.railScroll::-webkit-scrollbar {
+    height: 6px;
+}
+
+.railScroll::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: 4px;
+}
+
+.railScroll::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+}
+
+.railScroll>div {
+    scroll-snap-align: start;
+    flex-shrink: 0;
+    width: 220px;
+}
+
+@media (max-width: 650px) {
+    .searchBox {
+        flex-wrap: wrap;
+        padding: 10px;
+        border-radius: 16px;
+    }
+
+    .searchInput {
+        width: 100%;
+        order: -1;
+        margin-bottom: 8px;
+    }
+
+    .filterToggle {
+        margin: 0;
+        flex: 1;
+        justify-content: center;
+    }
+
+    .searchBtn {
+        flex: 1;
+    }
+
+    .railScroll>div {
+        width: 180px;
+    }
+}

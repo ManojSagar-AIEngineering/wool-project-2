@@ -1,0 +1,180 @@
+.container {
+    position: relative;
+    background: linear-gradient(135deg, #0f0f0a 0%, #1a1208 50%, #0f0f0a 100%);
+    border: 2px solid #C9A84C;
+    border-radius: 18px;
+    overflow: hidden;
+    padding: 24px;
+}
+
+.container::before {
+    content: '';
+    position: absolute;
+    inset: 6px;
+    border: 1px solid rgba(201, 168, 76, 0.2);
+    border-radius: 12px;
+    pointer-events: none;
+}
+
+/* Seal */
+.seal {
+    position: absolute;
+    top: 16px;
+    right: 20px;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: 3px solid #C9A84C;
+    background: rgba(201, 168, 76, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sealInner {
+    text-align: center;
+}
+
+.sealCheck {
+    display: block;
+    font-size: 22px;
+    color: #C9A84C;
+    line-height: 1;
+}
+
+.sealText {
+    display: block;
+    font-size: 8px;
+    font-weight: 800;
+    color: #C9A84C;
+    letter-spacing: 1px;
+    margin-top: 1px;
+}
+
+/* Header */
+.content {
+    position: relative;
+    padding-right: 80px;
+}
+
+.header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+}
+
+.headerLeft {
+    flex: 1;
+}
+
+.certTitle {
+    font-size: 18px;
+    font-weight: 800;
+    color: #C9A84C;
+    margin-bottom: 4px;
+    font-family: serif;
+}
+
+.subtitle {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.certIdBadge {
+    text-align: right;
+}
+
+.certIdLabel {
+    display: block;
+    font-size: 9px;
+    font-weight: 700;
+    color: rgba(201, 168, 76, 0.7);
+    letter-spacing: 1px;
+    margin-bottom: 2px;
+}
+
+.certId {
+    font-family: monospace;
+    font-size: 11px;
+    color: rgba(201, 168, 76, 0.9);
+}
+
+/* Divider */
+.divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #C9A84C44, #C9A84C88, #C9A84C44, transparent);
+    margin-bottom: 14px;
+}
+
+/* Grid */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 24px;
+    margin-bottom: 16px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.fieldLabel {
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #C9A84C;
+}
+
+.fieldVal {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* Footer */
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding-top: 12px;
+    border-top: 1px solid rgba(201, 168, 76, 0.2);
+}
+
+.verifyUrl {
+    font-size: 11px;
+    color: rgba(201, 168, 76, 0.6);
+    font-family: monospace;
+}
+
+.downloadBtn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 9px 18px;
+    background: linear-gradient(135deg, #C9A84C, #a67c2e);
+    border: none;
+    border-radius: 9px;
+    color: #000;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: inherit;
+    transition: opacity 0.2s;
+}
+
+.downloadBtn:hover {
+    opacity: 0.9;
+}
+
+@media (max-width: 500px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}

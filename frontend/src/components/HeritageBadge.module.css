@@ -1,0 +1,44 @@
+.badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #fff;
+    background: linear-gradient(135deg, #F59E0B, #D87D4A);
+    /* Gold/Orange gradient */
+    box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.2);
+}
+
+.sm {
+    width: 18px;
+    height: 18px;
+}
+
+.md {
+    width: 20px;
+    height: 20px;
+    border-radius: 20px;
+}
+
+.lg {
+    width: 24px;
+    height: 24px;
+    border-radius: 20px;
+}
+
+/* If label is shown, expand width */
+.badge:has(.label) {
+    width: auto;
+    padding: 0 10px 0 6px;
+    border-radius: 20px;
+    gap: 4px;
+}
+
+.label {
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.icon {
+    flex-shrink: 0;
+}
